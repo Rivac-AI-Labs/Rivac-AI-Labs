@@ -37,9 +37,32 @@ We build full end-to-end GTM systems: prospecting and lead research, qualificati
 
 It sits on a foundation of your ICP, clean CRM data, company knowledge and connected systems.
 
-## Around the GTM core
+### AI agents inside the system
 
-Workflow and business process automation · CRM/ERP and enterprise integration · data intelligence, document AI and analytics · Answer and Generative Engine Optimization (AEO/GEO) · AI strategy, readiness and governance · engineering and software development · computer vision and voice AI · marketing and content · managed AI support and retainers.
+AI agents research accounts and buyers against your ideal customer profile, qualify new enquiries, draft outreach and route leads to the right owner. They work inside the CRM and tools you already use, and at launch a person approves every customer-facing send.
+
+### AEO/GEO: getting found in AI search
+
+Answer and Generative Engine Optimization helps buyers find you in ChatGPT, Gemini, Perplexity and AI search results, feeding the top of your pipeline. The work covers AI visibility audits, question and search-intent mapping, fact sheets and schema, answer-ready content, llms.txt and AI crawler access, and ongoing monitoring of how AI engines describe you.
+
+## Our top 10 services
+
+GTM Systems comes first; the rest power it or sit around it.
+
+| # | Service | What it covers |
+|---|---|---|
+| 1 | [**GTM Systems (Go-to-Market)**](https://rivaclabs.com/services/gtm-systems) | Outbound, inbound qualification, lead routing, nurture and analytics: find and qualify the right buyers, follow up on time and turn every reply into tracked pipeline |
+| 2 | [**Workflow & Business Process Automation**](https://rivaclabs.com/services/workflow-business-process-automation) | Automates the handoffs around your pipeline: routing, approvals, tasks, reminders and speed-to-lead |
+| 3 | [**Managed AI Support & Retainers**](https://rivaclabs.com/services/managed-ai-support-retainers) | Monitoring, tuning and a monthly report after launch, so the system keeps working as your market changes |
+| 4 | [**Answer & Generative Engine Optimization (AEO/GEO)**](https://rivaclabs.com/services/answer-generative-engine-optimization) | Measuring and improving how often AI engines like ChatGPT, Claude, Gemini and Perplexity cite and recommend a brand |
+| 5 | [**Computer Vision & Voice AI Solutions**](https://rivaclabs.com/services/computer-vision-voice-ai) | Custom computer-vision and voice-AI systems for inspection, analytics and conversational phone experiences |
+| 6 | [**CRM/ERP & Enterprise Systems Integration**](https://rivaclabs.com/services/crm-erp-enterprise-integration) | Connects agents and automations to the CRM, ERP and tools you already use, so data moves both ways |
+| 7 | [**Data Intelligence, Document AI & Applied Analytics**](https://rivaclabs.com/services/data-intelligence-analytics) | Gives agents accurate context from your own documents and records, and turns activity into reporting |
+| 8 | [**AI Strategy, Readiness & Governance**](https://rivaclabs.com/services/ai-strategy-governance) | Readiness, data-protection and governance work, so the system is safe to run and easy to approve internally |
+| 9 | [**Engineering & Software Development**](https://rivaclabs.com/services/engineering-software-development) | Custom software, APIs and agents for the parts that off-the-shelf tools cannot handle |
+| 10 | [**Marketing, Content & Social Media**](https://rivaclabs.com/services/marketing-content-social) | Content, social and platform-specific growth strategy |
+
+All services: [rivaclabs.com/services](https://rivaclabs.com/services)
 
 ## Open source
 
